@@ -1,0 +1,121 @@
+=========================
+Python
+=========================
+
+pycache/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+=========================
+Virtual environments
+=========================
+
+.venv/
+venv/
+env/
+ENV/
+
+=========================
+Environment / secrets
+=========================
+
+.env
+.env.*
+!.env.example
+
+=========================
+Hugging Face / ML models
+=========================
+Downloaded/generated embedding models
+
+models/
+
+Hugging Face cache
+
+.huggingface/
+huggingface_cache/
+.cache/
+.cache/huggingface/
+
+Common ML model/checkpoint files
+
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+=========================
+Vector databases / stores
+=========================
+
+chroma_store/
+
+=========================
+Local data
+=========================
+
+data/
+
+=========================
+Evaluation artifacts
+=========================
+
+evals/
+
+=========================
+Generated goldens / test artifacts
+=========================
+
+goldens/
+
+=========================
+DeepEval
+=========================
+
+.deepeval/
+
+=========================
+IDE / editor
+=========================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+=========================
+Logs / temporary files
+=========================
+
+*.log
+tmp/
+temp/
+
+=========================
+Coverage / testing
+=========================
+
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+=========================
+Build artifacts
+=========================
+
+build/
+dist/
+*.egg-info/
+
+=========================
+uv
+=========================
+uv's project lockfile should

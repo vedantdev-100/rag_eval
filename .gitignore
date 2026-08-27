@@ -54,7 +54,7 @@ Vector databases / stores
 
 chroma_store/
 
-=========================
+
 Local data
 =========================
 
@@ -64,13 +64,13 @@ data/
 Evaluation artifacts
 =========================
 
-evals/
+# evals/
 
 =========================
 Generated goldens / test artifacts
 =========================
 
-goldens/
+# goldens/
 
 =========================
 DeepEval

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "g001",
+    "query": "What is online eval and how is it different from offline eval?",
+    "ideal_answer": "Online eval is evaluating your system on live production traffic after deployment, as real users interact with it. Its biggest characteristic is that it works without an answer key or golden dataset\u2014you have to estimate on the go what the right answer could be. It runs continuously after deployment on whatever questions real users ask, which you cannot anticipate in advance. The key distinction is that offline eval checks whether your application is working correctly, whereas online eval tells you whether your application is running normally in production. The two are not rivals or replacements\u2014they are complementary and are meant to be used together.",
+    "source": "Session 4"
+  },
+  {
+    "id": "g002",
+    "query": "faithfulness vs groundedness kya hota hai?",
+    "ideal_answer": "Faithfulness, which is sometimes also called groundedness, means that the answer was generated on the basis of the given context\u2014the relevant retrieved documents\u2014and that no extra facts were invented beyond what the context contained. For example, if someone asks the duration of the machine learning course and the retrieved document says 3 weeks, the answer should state that the duration is 3 weeks and nothing more. It should not add unrelated extra information, like saying it's a great course or pitching the Python course. The answer must stay grounded in the context.",
+    "source": "Session 3"
+  },
+  {
+    "id": "g003",
+    "query": "how do i know if my eval is reference based or reference free?",
+    "ideal_answer": "The simplest way to tell is to ask one question: is the correct answer given in your golden dataset or not? If a correct answer is defined in advance for each test case, and you grade by comparing the output against that reference, then it is reference-based evaluation. If there is no correct answer in the data\u2014for example, you only have a list of questions and you rely on human judgment and a rubric to score the output\u2014then it is reference-free evaluation. So reference-based means the answer is known beforehand; reference-free means it isn't and you judge without a predefined answer.",
+    "source": "Session 3"
+  },
+  {
+    "id": "g004",
+    "query": "why can't we test llm apps the same way we test normal software?",
+    "ideal_answer": "Testing an LLM application is not as straightforward as testing normal software. Traditional software testing checks whether deterministic logic gives the expected output\u2014the same input always produces the same fixed output. LLM application testing is different because the behaviour is probabilistic rather than deterministic, so instead of checking for one fixed correct output, you have to check whether the output meets a definition of 'good'. That is why LLM evaluation needs a different, more involved approach than traditional software testing.",
+    "source": "Session 1"
+  },
+  {
+    "id": "g005",
+    "query": "why can't we just compare the generated sql query with the correct one character by character?",
+    "ideal_answer": "Comparing the generated SQL query with the correct query character by character is not a good strategy, because a single result can be produced by multiple different queries. The query your data analyst wrote and the query the LLM generated to solve the same problem may be different textually, yet both are correct. So instead of matching the query strings, you run both queries on the database, get a result set\u2014a table\u2014from each, and compare the two tables. If both tables are the same, the generated query is considered correct.",
+    "source": "Session 8"
+  }
+]
